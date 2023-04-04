@@ -1,0 +1,1 @@
+Welcome to the General Electronics Subsystem page! This section is concerned with any miscellaneous electronic components that dont otherwise fit into another catagory but are vital to the success of the project!
