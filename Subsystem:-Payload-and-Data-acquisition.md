@@ -1,0 +1,1 @@
+Welcome to the Payload and Data acquisition Subsystem! This Subsystem is concerned with the mission: to scan the ground and determine unsafe landing spots to then avoid them!
