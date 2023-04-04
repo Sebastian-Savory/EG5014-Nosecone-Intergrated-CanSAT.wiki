@@ -1,0 +1,1 @@
+Welcome to the Structure subsystem page! This page refers to the system concerned with anything load bearing be it from lauch forces, aerodynamic forces and from parachute opening forces.
