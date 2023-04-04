@@ -1,0 +1,1 @@
+Welcome to the Processing Subsystem page! This subsystem is concerned with with the processing done to the caputured to images to then issue commands!
