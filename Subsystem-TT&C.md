@@ -1,0 +1,1 @@
+Welcome to the TT&C subsystem! This section deals with Altitude, attitude and GPS positioning and how to relate to the rest of the system!
